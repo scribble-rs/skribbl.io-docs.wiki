@@ -1,0 +1,5 @@
+* [Home](https://github.com/scribble-rs/skribbl.io-docs/wiki)
+* [Initial message or ping (client)](2%20Initial%20message%20or%20ping%20\(client\))
+* [Initial response or pong (server)](3%20Initial%20response%20or%20pong%20\(server\))
+* [Begin data flow (client)](5%20Begin%20data%20flow%20\(client\))
+* [Game data](42%20Game%20data)

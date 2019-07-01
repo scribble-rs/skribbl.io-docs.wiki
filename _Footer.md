@@ -1,0 +1,1 @@
+This documentation is licensed under [CC-BY-4.0](https://github.com/scribble-rs/skribbl.io-docs/blob/master/LICENSE).
