@@ -1,5 +1,5 @@
 * [Home](https://github.com/scribble-rs/skribbl.io-docs/wiki)
-* 42 Game data
+* [Game data](42%20Game%20data)
 * [Choose word (client)](42%20Choose%20word%20\(client\))
 * [Choose word (server)](42%20Choose%20word%20\(server\))
 * [Clear canvas (client or server)](42%20Clear%20canvas%20\(client%20or%20server\))
