@@ -8,16 +8,13 @@ drawCommands
 ## Argument
 - Draw command : *array*
 	- i: Stroke data : *array*
-		- 0: Tool index : *int*
-			- `0`: Pen
-			- `1`: Eraser
-			- `2`: Flood fill
+		- 0: [Tool index](Draw%20tools) : *int*
 		- 1: [Color index](Colors) : *int*
 		- 2: Brush size : *float*
-		- 3: From X : *int*
-		- 4: From Y : *int*
-		- 5: To X : *int*
-		- 6: To Y : *int*
+		- 3: [From X](Canvas) : *int*
+		- 4: [From Y](Canvas) : *int*
+		- 5: [To X](Canvas) : *int*
+		- 6: [To Y](Canvas) : *int*
 ## Example:
 ```JSON
 [

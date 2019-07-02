@@ -1,11 +1,9 @@
 # Wiki
 * [Home](https://github.com/scribble-rs/skribbl.io-docs/wiki)
 # Client
-* [Begin data flow (client)](Begin%20data%20flow%20\(client\))
 * [Choose word (client)](Choose%20word%20\(client\))
 * [Clear canvas (client)](Clear%20canvas%20\(client\))
 * [Draw (client)](Draw%20\(client\))
-* [Initial message or ping (client)](Initial%20message%20or%20ping%20\(client\))
 * [Send chat message (client)](Send%20chat%20message%20\(client\))
 * [Set lobby custom words exclusive (client)](Set%20lobby%20custom%20words%20exclusive%20\(client\))
 * [Set lobby draw time (client)](Set%20lobby%20draw%20time%20\(client\))
@@ -17,8 +15,7 @@
 * [Connected to lobby (server)](Connected%20to%20lobby%20\(server\))
 * [Current word (server)](Current%20word%20\(server\))
 * [Disconnected from lobby (server)](Disconnected%20from%20lobby%20\(server\))
-* [Draw (client or server)](Draw%20\(client%20or%20server\))
-* [Initial response or pong (server)](Initial%20response%20or%20pong%20\(server\))
+* [Draw (server)](Draw%20\(server\))
 * [Kicked from lobby (server)](Kicked%20from%20lobby%20\(server\))
 * [Notify server restart (server)](Notify%20server%20restart%20\(server\))
 * [Player has been connected (server)](Player%20has%20been%20connected%20\(server\))
