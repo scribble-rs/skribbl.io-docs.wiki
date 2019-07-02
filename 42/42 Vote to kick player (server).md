@@ -1,4 +1,4 @@
-# 42 : Votekick (server)
+# 42 : Vote kick player (server)
 ## Description
 This message notifies that a player has been voted to be kicked from the lobby.
 ## Key : *string*
