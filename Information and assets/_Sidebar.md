@@ -1,0 +1,6 @@
+* [Home](https://github.com/scribble-rs/skribbl.io-docs/wiki)
+* [Art assets](Art%20assets)
+* [Canvas](Canvas)
+* [Colors](Colors)
+* [Drawing tools](Drawing%20tools)
+* [Sound effects](Sound%20effects)
